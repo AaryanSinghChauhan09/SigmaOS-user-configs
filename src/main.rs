@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-user-configs — CLI over the persistent user store.
 //!
 //! Commands:
