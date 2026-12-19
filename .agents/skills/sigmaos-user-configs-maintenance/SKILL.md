@@ -1,6 +1,6 @@
 ---
 name: sigmaos-user-configs-maintenance
-description: Maintain SigmaOS-user-configs (system): User configs component for SigmaOS
+description: "Maintain SigmaOS-user-configs (system): User configs component for SigmaOS"
 ---
 
 # SigmaOS-user-configs Maintenance & Parity Skill
