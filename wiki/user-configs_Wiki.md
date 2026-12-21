@@ -1,6 +1,6 @@
 # SigmaOS-user-configs Component Wiki
 
-User configs component for SigmaOS
+per-user configuration tree inventory
 
 ## Component contract
 
