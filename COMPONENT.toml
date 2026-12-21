@@ -3,7 +3,7 @@ name = "SigmaOS-user-configs"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "User configs component for SigmaOS"
+description = "per-user configuration tree inventory"
 upstream = []
 
 [contract]
