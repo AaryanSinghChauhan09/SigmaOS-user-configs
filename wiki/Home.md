@@ -4,7 +4,7 @@ User configs component for SigmaOS
 
 ## Overview
 
-`SigmaOS-user-configs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-user-configs` — per-user configuration tree inventory. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
