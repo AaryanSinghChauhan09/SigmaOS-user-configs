@@ -4,7 +4,7 @@ per-user configuration tree inventory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-user-configs`, `sigmaos-user-configs`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
