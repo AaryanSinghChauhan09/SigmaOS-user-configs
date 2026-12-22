@@ -1,6 +1,6 @@
 # SigmaOS-user-configs
 
-- **Description:** User configs component for SigmaOS
+- **Description:** per-user configuration tree inventory
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~155 non-empty LOC
 - **Tests:** `tests/` present
